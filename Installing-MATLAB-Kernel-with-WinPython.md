@@ -1,3 +1,5 @@
+# Installation
+
 This page describes how to install MATLAB Kernel on [WinPython](https://winpython.github.io/).
 It is assumed that MATLAB is installed.
 
@@ -9,5 +11,6 @@ It is assumed that MATLAB is installed.
 6. Launch Jupyter Notebook using `Jupyter Notebook.exe"` in %WinPythonFolder.
 7. Choose MATLAB from the Kernel Menu.
 
-Known Issues:
+# Known Issues
+
 1. MATLAB Kernel is installed in `C:\ProgramData\jupyter\kernels\matlab`. How could one put it under %WinPythonFolder and still make it work?
